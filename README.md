@@ -1,0 +1,2 @@
+# Novamind.ai
+Freedom 
